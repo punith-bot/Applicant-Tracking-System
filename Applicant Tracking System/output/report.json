@@ -1,0 +1,2027 @@
+{
+  "jd_summary": {
+    "title": "Senior AI Engineer",
+    "min_years": 5.0,
+    "max_years": 9.0,
+    "must_have_skills": [
+      "embeddings",
+      "vector database",
+      "semantic search",
+      "information retrieval",
+      "python",
+      "ranking",
+      "retrieval"
+    ],
+    "nice_to_have_skills_count": 38
+  },
+  "top_candidates": [
+    {
+      "candidate_id": "CAND_0005260",
+      "rank": 1,
+      "final_score": 0.8962161095614712,
+      "score_breakdown": {
+        "skill_match": 0.677,
+        "career_quality": 0.875,
+        "experience_fit": 0.64,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.7762,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 1.0,
+        "combo_bonus": 0.12,
+        "matched_must": 5,
+        "final_score": 0.8962
+      },
+      "reasoning": "Senior NLP Engineer at Netflix, 5.2y exp; Senior NLP Engineer at Netflix; skills: MLOps, Information Retrieval, Semantic Search, Deep Learning, Python; JD coverage: 5/7 (embeddings, semantic search, information retrieval, python, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0081846",
+      "rank": 2,
+      "final_score": 0.8270153707805197,
+      "score_breakdown": {
+        "skill_match": 0.6936,
+        "career_quality": 0.875,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.827,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 1.0,
+        "combo_bonus": 0.0,
+        "matched_must": 5,
+        "final_score": 0.827
+      },
+      "reasoning": "Lead AI Engineer at Razorpay, 6.7y exp; Lead AI Engineer at Razorpay; Senior Machine Learning Engineer; skills: Information Retrieval, LlamaIndex, Learning to Rank, Elasticsearch, PyTorch; JD coverage: 5/7 (embeddings, semantic search, information retrieval, python, retrieval)..."
+    },
+    {
+      "candidate_id": "CAND_0099401",
+      "rank": 3,
+      "final_score": 0.798451867794035,
+      "score_breakdown": {
+        "skill_match": 0.6463,
+        "career_quality": 0.875,
+        "experience_fit": 0.86,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.7985,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 1.0,
+        "combo_bonus": 0.0,
+        "matched_must": 5,
+        "final_score": 0.7985
+      },
+      "reasoning": "NLP Engineer at Dream11, 7.7y exp; NLP Engineer at Dream11; Search Engineer; skills: BM25, Embeddings, Deep Learning, Qdrant, Information Retrieval; JD coverage: 5/7 (embeddings, semantic search, information retrieval, python, retrieval); GitHub 24/100."
+    },
+    {
+      "candidate_id": "CAND_0051630",
+      "rank": 4,
+      "final_score": 0.7426025540883945,
+      "score_breakdown": {
+        "skill_match": 0.5737,
+        "career_quality": 1.0,
+        "experience_fit": 0.8,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.7913,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.07,
+        "matched_must": 4,
+        "final_score": 0.7426
+      },
+      "reasoning": "Machine Learning Engineer at Razorpay, 6.0y exp; Machine Learning Engineer at Razorpay; AI Engineer; skills: Elasticsearch, Hugging Face Transformers, MLflow, Embeddings, Recommendation Systems; JD coverage: 4/7 (embeddings, information retrieval, python, retrieval); GitHub 66..."
+    },
+    {
+      "candidate_id": "CAND_0068351",
+      "rank": 5,
+      "final_score": 0.72739468245996,
+      "score_breakdown": {
+        "skill_match": 0.5486,
+        "career_quality": 0.9167,
+        "experience_fit": 0.88,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 1.0,
+        "base_score": 0.7852,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.06,
+        "matched_must": 4,
+        "final_score": 0.7274
+      },
+      "reasoning": "Lead AI Engineer at Sarvam AI, 6.4y exp; Lead AI Engineer at Sarvam AI; Staff Machine Learning Engineer; skills: Deep Learning, Qdrant, Elasticsearch, PEFT, Python; JD coverage: 4/7 (information retrieval, python, ranking, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0032270",
+      "rank": 6,
+      "final_score": 0.6925859546387627,
+      "score_breakdown": {
+        "skill_match": 0.6317,
+        "career_quality": 0.7,
+        "experience_fit": 0.48,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.6926,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 1.0,
+        "combo_bonus": 0.0,
+        "matched_must": 5,
+        "final_score": 0.6926
+      },
+      "reasoning": "Data Scientist at Tech Mahindra, 4.4y exp; Data Scientist at Tech Mahindra; Senior Software Engineer (ML); skills: Semantic Search, Information Retrieval, Python, Fine-tuning LLMs, Qdrant; JD coverage: 5/7 (embeddings, semantic search, information retrieval, python, retrieval)..."
+    },
+    {
+      "candidate_id": "CAND_0077337",
+      "rank": 7,
+      "final_score": 0.6886424482862609,
+      "score_breakdown": {
+        "skill_match": 0.5751,
+        "career_quality": 0.9375,
+        "experience_fit": 1.0,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.8102,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.6886
+      },
+      "reasoning": "Staff Machine Learning Engineer at Paytm, 7.0y exp; Staff Machine Learning Engineer at Paytm; Senior NLP Engineer; skills: Semantic Search, QLoRA, Pinecone, BM25, Information Retrieval; JD coverage: 4/7 (semantic search, information retrieval, python, retrieval); GitHub 68/100."
+    },
+    {
+      "candidate_id": "CAND_0008425",
+      "rank": 8,
+      "final_score": 0.6600637131271844,
+      "score_breakdown": {
+        "skill_match": 0.5625,
+        "career_quality": 0.9167,
+        "experience_fit": 0.84,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.7765,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.6601
+      },
+      "reasoning": "Senior NLP Engineer at Ola, 7.8y exp; Senior NLP Engineer at Ola; Senior ML Engineer \u2014 Search & Ranking; skills: Learning to Rank, Qdrant, Sentence Transformers, NLP, TensorFlow; JD coverage: 4/7 (semantic search, information retrieval, python, retrieval); GitHub 53/100."
+    },
+    {
+      "candidate_id": "CAND_0070398",
+      "rank": 9,
+      "final_score": 0.659169286041684,
+      "score_breakdown": {
+        "skill_match": 0.5676,
+        "career_quality": 0.8333,
+        "experience_fit": 0.96,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.7755,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.6592
+      },
+      "reasoning": "Machine Learning Engineer at Genpact AI, 7.2y exp; Machine Learning Engineer at Genpact AI; Applied ML Engineer; skills: BM25, RAG, FAISS, Embeddings, PyTorch; JD coverage: 4/7 (embeddings, information retrieval, python, retrieval); GitHub 63/100."
+    },
+    {
+      "candidate_id": "CAND_0007460",
+      "rank": 10,
+      "final_score": 0.6528357225535573,
+      "score_breakdown": {
+        "skill_match": 0.552,
+        "career_quality": 0.75,
+        "experience_fit": 0.54,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.6857,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.07,
+        "matched_must": 4,
+        "final_score": 0.6528
+      },
+      "reasoning": "AI Engineer at Salesforce, 4.7y exp; AI Engineer at Salesforce; skills: LangChain, PEFT, Embeddings, Weaviate, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 53/100."
+    },
+    {
+      "candidate_id": "CAND_0058688",
+      "rank": 11,
+      "final_score": 0.6472516955489099,
+      "score_breakdown": {
+        "skill_match": 0.5421,
+        "career_quality": 0.875,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.6,
+        "base_score": 0.7615,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.6473
+      },
+      "reasoning": "AI Engineer at Vedantu, 6.7y exp; AI Engineer at Vedantu; Recommendation Systems Engineer; skills: scikit-learn, LlamaIndex, Embeddings, TensorFlow, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 39/100."
+    },
+    {
+      "candidate_id": "CAND_0026532",
+      "rank": 12,
+      "final_score": 0.6356769417708494,
+      "score_breakdown": {
+        "skill_match": 0.541,
+        "career_quality": 1.0,
+        "experience_fit": 0.56,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.7479,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.6357
+      },
+      "reasoning": "Recommendation Systems Engineer at Zomato, 4.8y exp; Recommendation Systems Engineer at Zomato; skills: LoRA, PEFT, Embeddings, Semantic Search, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 32/100."
+    },
+    {
+      "candidate_id": "CAND_0024620",
+      "rank": 13,
+      "final_score": 0.628944310061829,
+      "score_breakdown": {
+        "skill_match": 0.5308,
+        "career_quality": 0.9167,
+        "experience_fit": 0.78,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.6,
+        "base_score": 0.7399,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.6289
+      },
+      "reasoning": "AI Engineer at PharmEasy, 5.9y exp; AI Engineer at PharmEasy; NLP Engineer; skills: Semantic Search, BM25, Information Retrieval, Python, LlamaIndex; JD coverage: 4/7 (semantic search, information retrieval, python, retrieval); GitHub 33/100."
+    },
+    {
+      "candidate_id": "CAND_0022870",
+      "rank": 14,
+      "final_score": 0.6262842923481228,
+      "score_breakdown": {
+        "skill_match": 0.6137,
+        "career_quality": 0.2,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.6263,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 1.0,
+        "combo_bonus": 0.0,
+        "matched_must": 5,
+        "final_score": 0.6263
+      },
+      "reasoning": "AI Specialist at HCL, 6.7y exp; AI Specialist at HCL; ML Engineer; skills: Information Retrieval, Semantic Search, Elasticsearch, LangChain, Qdrant; JD coverage: 5/7 (embeddings, semantic search, information retrieval, python, retrieval); GitHub 36/100."
+    },
+    {
+      "candidate_id": "CAND_0007391",
+      "rank": 15,
+      "final_score": 0.6172777601325233,
+      "score_breakdown": {
+        "skill_match": 0.522,
+        "career_quality": 1.0,
+        "experience_fit": 0.46,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.7262,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.6173
+      },
+      "reasoning": "Data Scientist at Locobuzz, 4.3y exp; Data Scientist at Locobuzz; ML Engineer; skills: Python, Information Retrieval, TensorFlow, PyTorch, Pinecone; JD coverage: 4/7 (embeddings, information retrieval, python, retrieval); GitHub 35/100."
+    },
+    {
+      "candidate_id": "CAND_0052360",
+      "rank": 16,
+      "final_score": 0.5882787390775878,
+      "score_breakdown": {
+        "skill_match": 0.5146,
+        "career_quality": 1.0,
+        "experience_fit": 0.2,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 1.0,
+        "base_score": 0.6921,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5883
+      },
+      "reasoning": "ML Engineer at Wysa, 3.0y exp; ML Engineer at Wysa; skills: Python, Embeddings, FAISS, Information Retrieval, PyTorch; JD coverage: 4/7 (embeddings, information retrieval, python, retrieval); GitHub 34/100."
+    },
+    {
+      "candidate_id": "CAND_0034400",
+      "rank": 17,
+      "final_score": 0.5784399640680042,
+      "score_breakdown": {
+        "skill_match": 0.5236,
+        "career_quality": 0.875,
+        "experience_fit": 0.36,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.6805,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5784
+      },
+      "reasoning": "ML Engineer at TCS, 3.8y exp; ML Engineer at TCS; Junior ML Engineer; skills: Qdrant, Milvus, Information Retrieval, Elasticsearch, Fine-tuning LLMs; JD coverage: 4/7 (embeddings, information retrieval, python, retrieval); GitHub 44/100."
+    },
+    {
+      "candidate_id": "CAND_0075439",
+      "rank": 18,
+      "final_score": 0.568407310867837,
+      "score_breakdown": {
+        "skill_match": 0.5478,
+        "career_quality": 0.75,
+        "experience_fit": 0.46,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.6687,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5684
+      },
+      "reasoning": "Machine Learning Engineer at Flipkart, 4.3y exp; Machine Learning Engineer at Flipkart; AI Engineer; skills: Learning to Rank, LoRA, Elasticsearch, OpenSearch, Vector Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 66/100."
+    },
+    {
+      "candidate_id": "CAND_0044855",
+      "rank": 19,
+      "final_score": 0.5436240946441281,
+      "score_breakdown": {
+        "skill_match": 0.4623,
+        "career_quality": 0.8333,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.7287,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.07,
+        "matched_must": 3,
+        "final_score": 0.5436
+      },
+      "reasoning": "Senior Data Scientist at Flipkart, 6.6y exp; Senior Data Scientist at Flipkart; Recommendation Systems Engineer; skills: Learning to Rank, Hugging Face Transformers, OpenSearch, Information Retrieval, Pinecone; JD coverage: 3/7 (embeddings, information retrieval, retrieval); G..."
+    },
+    {
+      "candidate_id": "CAND_0028793",
+      "rank": 20,
+      "final_score": 0.5431044898678694,
+      "score_breakdown": {
+        "skill_match": 0.4315,
+        "career_quality": 0.8333,
+        "experience_fit": 0.96,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.7279,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.07,
+        "matched_must": 3,
+        "final_score": 0.5431
+      },
+      "reasoning": "Search Engineer at Google, 7.2y exp; Search Engineer at Google; Senior Data Scientist; skills: Embeddings, LoRA, Learning to Rank, Information Retrieval, PEFT; JD coverage: 3/7 (embeddings, information retrieval, retrieval); GitHub 83/100."
+    },
+    {
+      "candidate_id": "CAND_0054318",
+      "rank": 21,
+      "final_score": 0.5428793785486713,
+      "score_breakdown": {
+        "skill_match": 0.5191,
+        "career_quality": 0.75,
+        "experience_fit": 0.3,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.6387,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5429
+      },
+      "reasoning": "AI Research Engineer at BYJU'S, 3.5y exp; AI Research Engineer at BYJU'S; skills: MLflow, Semantic Search, Information Retrieval, PyTorch, FAISS; JD coverage: 4/7 (semantic search, information retrieval, python, retrieval); GitHub 22/100."
+    },
+    {
+      "candidate_id": "CAND_0077285",
+      "rank": 22,
+      "final_score": 0.5322999799471629,
+      "score_breakdown": {
+        "skill_match": 0.4473,
+        "career_quality": 0.9167,
+        "experience_fit": 0.7,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.7112,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.07,
+        "matched_must": 3,
+        "final_score": 0.5323
+      },
+      "reasoning": "Recommendation Systems Engineer at Nykaa, 5.5y exp; Recommendation Systems Engineer at Nykaa; Applied ML Engineer; skills: LoRA, Pinecone, Sentence Transformers, Embeddings, Information Retrieval; JD coverage: 3/7 (embeddings, information retrieval, retrieval); GitHub 75/100."
+    },
+    {
+      "candidate_id": "CAND_0030468",
+      "rank": 23,
+      "final_score": 0.5292624020126158,
+      "score_breakdown": {
+        "skill_match": 0.4155,
+        "career_quality": 1.0,
+        "experience_fit": 0.68,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.7219,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.06,
+        "matched_must": 3,
+        "final_score": 0.5293
+      },
+      "reasoning": "Senior Applied Scientist at Swiggy, 5.4y exp; Senior Applied Scientist at Swiggy; skills: Information Retrieval Systems, TensorFlow, Machine Learning, Ranking Systems, OpenSearch; JD coverage: 3/7 (information retrieval, ranking, retrieval); GitHub 45/100."
+    },
+    {
+      "candidate_id": "CAND_0093193",
+      "rank": 24,
+      "final_score": 0.5249644806582604,
+      "score_breakdown": {
+        "skill_match": 0.4159,
+        "career_quality": 0.875,
+        "experience_fit": 0.82,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 1.0,
+        "base_score": 0.7153,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.06,
+        "matched_must": 3,
+        "final_score": 0.525
+      },
+      "reasoning": "Senior Machine Learning Engineer at Niramai, 7.9y exp; Senior Machine Learning Engineer at Niramai; Lead AI Engineer; skills: Ranking Systems, Qdrant, OpenSearch, TensorFlow, Information Retrieval Systems; JD coverage: 3/7 (information retrieval, ranking, retrieval); GitHub 34..."
+    },
+    {
+      "candidate_id": "CAND_0000803",
+      "rank": 25,
+      "final_score": 0.5195339640146276,
+      "score_breakdown": {
+        "skill_match": 0.5363,
+        "career_quality": 0.25,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 1.0,
+        "base_score": 0.6112,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5195
+      },
+      "reasoning": "Marketing Manager at Initech, 6.7y exp; Marketing Manager at Initech; Sales Executive; skills: MLflow, LLMs, Vector Search, Fine-tuning LLMs, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0085289",
+      "rank": 26,
+      "final_score": 0.5185198480751049,
+      "score_breakdown": {
+        "skill_match": 0.5344,
+        "career_quality": 0.25,
+        "experience_fit": 0.96,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.61,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5185
+      },
+      "reasoning": "Mechanical Engineer at Globex Inc, 7.2y exp; Mechanical Engineer at Globex Inc; Marketing Manager; skills: Recommendation Systems, LLMs, RAG, Hugging Face Transformers, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0004393",
+      "rank": 27,
+      "final_score": 0.5184641879717053,
+      "score_breakdown": {
+        "skill_match": 0.5313,
+        "career_quality": 0.25,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.61,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5185
+      },
+      "reasoning": "Sales Executive at Globex Inc, 7.3y exp; Sales Executive at Globex Inc; skills: MLflow, Pinecone, Recommendation Systems, RAG, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0096636",
+      "rank": 28,
+      "final_score": 0.5170021711464897,
+      "score_breakdown": {
+        "skill_match": 0.5321,
+        "career_quality": 0.25,
+        "experience_fit": 0.98,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.6082,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.517
+      },
+      "reasoning": "HR Manager at Dunder Mifflin, 7.1y exp; HR Manager at Dunder Mifflin; Sales Executive; skills: RAG, Recommendation Systems, LLMs, Fine-tuning LLMs, LangChain; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0085542",
+      "rank": 29,
+      "final_score": 0.5156937171085209,
+      "score_breakdown": {
+        "skill_match": 0.5191,
+        "career_quality": 0.25,
+        "experience_fit": 1.0,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.6067,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5157
+      },
+      "reasoning": "Accountant at Globex Inc, 7.0y exp; Accountant at Globex Inc; Project Manager; skills: Embeddings, Semantic Search, RAG, Information Retrieval, Vector Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0072112",
+      "rank": 30,
+      "final_score": 0.5154969468253683,
+      "score_breakdown": {
+        "skill_match": 0.5328,
+        "career_quality": 0.25,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.6065,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5155
+      },
+      "reasoning": "Business Analyst at Acme Corp, 6.7y exp; Business Analyst at Acme Corp; Sales Executive; skills: Embeddings, Hugging Face Transformers, Vector Search, RAG, LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0076526",
+      "rank": 31,
+      "final_score": 0.5152572783398699,
+      "score_breakdown": {
+        "skill_match": 0.5215,
+        "career_quality": 0.1667,
+        "experience_fit": 1.0,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 1.0,
+        "base_score": 0.6062,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5153
+      },
+      "reasoning": "Customer Support at Globex Inc, 7.0y exp; Customer Support at Globex Inc; Marketing Manager; skills: FAISS, Recommendation Systems, LLMs, Semantic Search, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0098288",
+      "rank": 32,
+      "final_score": 0.5148446340458671,
+      "score_breakdown": {
+        "skill_match": 0.3883,
+        "career_quality": 0.825,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 1.0,
+        "base_score": 0.7151,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.05,
+        "matched_must": 3,
+        "final_score": 0.5148
+      },
+      "reasoning": "Junior ML Engineer at Vedantu, 6.7y exp; Junior ML Engineer at Vedantu; Senior Software Engineer (ML); skills: Learning to Rank, Information Retrieval, scikit-learn, RAG, NLP; JD coverage: 3/7 (information retrieval, python, retrieval); GitHub 30/100."
+    },
+    {
+      "candidate_id": "CAND_0092551",
+      "rank": 33,
+      "final_score": 0.5142929332570184,
+      "score_breakdown": {
+        "skill_match": 0.5101,
+        "career_quality": 0.25,
+        "experience_fit": 0.88,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 1.0,
+        "base_score": 0.6051,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5143
+      },
+      "reasoning": "HR Manager at Dunder Mifflin, 6.4y exp; HR Manager at Dunder Mifflin; Marketing Manager; skills: Information Retrieval, LLMs, FAISS, Pinecone, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0091358",
+      "rank": 34,
+      "final_score": 0.5139594729045862,
+      "score_breakdown": {
+        "skill_match": 0.5147,
+        "career_quality": 0.25,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.6047,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.514
+      },
+      "reasoning": "Business Analyst at Acme Corp, 6.6y exp; Business Analyst at Acme Corp; Project Manager; skills: Information Retrieval, Embeddings, Semantic Search, RAG, Pinecone; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 4/100."
+    },
+    {
+      "candidate_id": "CAND_0019183",
+      "rank": 35,
+      "final_score": 0.5131503478504085,
+      "score_breakdown": {
+        "skill_match": 0.5406,
+        "career_quality": 0.25,
+        "experience_fit": 0.88,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 1.0,
+        "base_score": 0.6037,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5132
+      },
+      "reasoning": "Civil Engineer at Acme Corp, 7.6y exp; Civil Engineer at Acme Corp; Mechanical Engineer; skills: MLflow, Hugging Face Transformers, Fine-tuning LLMs, LLMs, Sentence Transformers; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0052459",
+      "rank": 36,
+      "final_score": 0.5124514779888282,
+      "score_breakdown": {
+        "skill_match": 0.532,
+        "career_quality": 0.1667,
+        "experience_fit": 0.98,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 1.0,
+        "base_score": 0.6029,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5125
+      },
+      "reasoning": "Graphic Designer at Acme Corp, 7.1y exp; Graphic Designer at Acme Corp; Project Manager; skills: Hugging Face Transformers, Semantic Search, Fine-tuning LLMs, Vector Search, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0037006",
+      "rank": 37,
+      "final_score": 0.5112901221381664,
+      "score_breakdown": {
+        "skill_match": 0.5143,
+        "career_quality": 0.25,
+        "experience_fit": 0.9,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.6015,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5113
+      },
+      "reasoning": "Civil Engineer at Acme Corp, 6.5y exp; Civil Engineer at Acme Corp; Accountant; skills: Semantic Search, Vector Search, Sentence Transformers, LangChain, RAG; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0051793",
+      "rank": 38,
+      "final_score": 0.5111150195035226,
+      "score_breakdown": {
+        "skill_match": 0.5323,
+        "career_quality": 0.25,
+        "experience_fit": 0.88,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.6013,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5111
+      },
+      "reasoning": "Mechanical Engineer at Dunder Mifflin, 6.4y exp; Mechanical Engineer at Dunder Mifflin; Project Manager; skills: Semantic Search, LangChain, Embeddings, Hugging Face Transformers, Recommendation Systems; JD coverage: 4/7 (embeddings, semantic search, information retrieval, ret..."
+    },
+    {
+      "candidate_id": "CAND_0028833",
+      "rank": 39,
+      "final_score": 0.5109640341463524,
+      "score_breakdown": {
+        "skill_match": 0.5161,
+        "career_quality": 0.25,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 1.0,
+        "base_score": 0.6011,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.511
+      },
+      "reasoning": "Marketing Manager at Stark Industries, 7.4y exp; Marketing Manager at Stark Industries; Project Manager; skills: Recommendation Systems, FAISS, Information Retrieval, Sentence Transformers, RAG; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0016282",
+      "rank": 40,
+      "final_score": 0.5102203926083462,
+      "score_breakdown": {
+        "skill_match": 0.5093,
+        "career_quality": 0.25,
+        "experience_fit": 0.98,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.6003,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5102
+      },
+      "reasoning": "Content Writer at Hooli, 7.1y exp; Content Writer at Hooli; Mechanical Engineer; skills: FAISS, Embeddings, Semantic Search, RAG, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 9/100."
+    },
+    {
+      "candidate_id": "CAND_0029119",
+      "rank": 41,
+      "final_score": 0.5086340961963365,
+      "score_breakdown": {
+        "skill_match": 0.5297,
+        "career_quality": 0.25,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5984,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5086
+      },
+      "reasoning": "Mechanical Engineer at Dunder Mifflin, 7.4y exp; Mechanical Engineer at Dunder Mifflin; Accountant; skills: FAISS, Pinecone, Information Retrieval, Semantic Search, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0088543",
+      "rank": 42,
+      "final_score": 0.507496854866695,
+      "score_breakdown": {
+        "skill_match": 0.5254,
+        "career_quality": 0.1667,
+        "experience_fit": 0.98,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.5971,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5075
+      },
+      "reasoning": "Graphic Designer at Wipro, 7.1y exp; Graphic Designer at Wipro; Accountant; skills: Vector Search, Embeddings, Fine-tuning LLMs, LLMs, Sentence Transformers; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 6/100."
+    },
+    {
+      "candidate_id": "CAND_0081253",
+      "rank": 43,
+      "final_score": 0.5068905384428155,
+      "score_breakdown": {
+        "skill_match": 0.521,
+        "career_quality": 0.25,
+        "experience_fit": 0.9,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5963,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5069
+      },
+      "reasoning": "Mechanical Engineer at Acme Corp, 6.5y exp; Mechanical Engineer at Acme Corp; Accountant; skills: Recommendation Systems, Embeddings, Sentence Transformers, RAG, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0048079",
+      "rank": 44,
+      "final_score": 0.5048916314985303,
+      "score_breakdown": {
+        "skill_match": 0.53,
+        "career_quality": 0.25,
+        "experience_fit": 0.84,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 1.0,
+        "base_score": 0.594,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5049
+      },
+      "reasoning": "Sales Executive at Hooli, 7.8y exp; Sales Executive at Hooli; Graphic Designer; skills: Embeddings, Fine-tuning LLMs, LangChain, FAISS, RAG; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 42/100."
+    },
+    {
+      "candidate_id": "CAND_0050556",
+      "rank": 45,
+      "final_score": 0.504790002600471,
+      "score_breakdown": {
+        "skill_match": 0.5225,
+        "career_quality": 0.25,
+        "experience_fit": 0.88,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5939,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5048
+      },
+      "reasoning": "Mechanical Engineer at Stark Industries, 6.4y exp; Mechanical Engineer at Stark Industries; Sales Executive; skills: Vector Search, Recommendation Systems, Hugging Face Transformers, Semantic Search, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrie..."
+    },
+    {
+      "candidate_id": "CAND_0081008",
+      "rank": 46,
+      "final_score": 0.5038458957131181,
+      "score_breakdown": {
+        "skill_match": 0.5222,
+        "career_quality": 0.25,
+        "experience_fit": 0.9,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5928,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5038
+      },
+      "reasoning": "HR Manager at Hooli, 6.5y exp; HR Manager at Hooli; skills: Embeddings, Recommendation Systems, Fine-tuning LLMs, Vector Search, LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 24/100."
+    },
+    {
+      "candidate_id": "CAND_0000683",
+      "rank": 47,
+      "final_score": 0.5036022596255814,
+      "score_breakdown": {
+        "skill_match": 0.5242,
+        "career_quality": 0.25,
+        "experience_fit": 0.84,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.5925,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5036
+      },
+      "reasoning": "Graphic Designer at Dunder Mifflin, 6.2y exp; Graphic Designer at Dunder Mifflin; Mechanical Engineer; skills: Semantic Search, Recommendation Systems, Fine-tuning LLMs, Information Retrieval, LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0063575",
+      "rank": 48,
+      "final_score": 0.5022992811990021,
+      "score_breakdown": {
+        "skill_match": 0.5179,
+        "career_quality": 0.1667,
+        "experience_fit": 0.96,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5909,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5023
+      },
+      "reasoning": "Business Analyst at TCS, 6.8y exp; Business Analyst at TCS; HR Manager; skills: Recommendation Systems, LangChain, Sentence Transformers, Embeddings, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 8/100."
+    },
+    {
+      "candidate_id": "CAND_0050841",
+      "rank": 49,
+      "final_score": 0.5013384150113247,
+      "score_breakdown": {
+        "skill_match": 0.5333,
+        "career_quality": 0.1667,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.5898,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5013
+      },
+      "reasoning": "Sales Executive at Stark Industries, 6.7y exp; Sales Executive at Stark Industries; skills: LangChain, Hugging Face Transformers, Information Retrieval, Sentence Transformers, LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0082137",
+      "rank": 50,
+      "final_score": 0.5009677175472242,
+      "score_breakdown": {
+        "skill_match": 0.5306,
+        "career_quality": 0.1667,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5894,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.501
+      },
+      "reasoning": "Operations Manager at Globex Inc, 7.4y exp; Operations Manager at Globex Inc; Content Writer; skills: LLMs, Semantic Search, Hugging Face Transformers, Information Retrieval, Fine-tuning LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0030686",
+      "rank": 51,
+      "final_score": 0.50054027426921,
+      "score_breakdown": {
+        "skill_match": 0.5211,
+        "career_quality": 0.25,
+        "experience_fit": 0.8,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5889,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5005
+      },
+      "reasoning": "Project Manager at Dunder Mifflin, 8.0y exp; Project Manager at Dunder Mifflin; HR Manager; skills: Hugging Face Transformers, Semantic Search, Recommendation Systems, Vector Search, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0011476",
+      "rank": 52,
+      "final_score": 0.5000122576840359,
+      "score_breakdown": {
+        "skill_match": 0.535,
+        "career_quality": 0.25,
+        "experience_fit": 0.84,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5882,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.5
+      },
+      "reasoning": "Business Analyst at Initech, 7.8y exp; Business Analyst at Initech; Customer Support; skills: Pinecone, LangChain, Semantic Search, FAISS, Fine-tuning LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0015912",
+      "rank": 53,
+      "final_score": 0.4997470258532762,
+      "score_breakdown": {
+        "skill_match": 0.5308,
+        "career_quality": 0.1667,
+        "experience_fit": 0.96,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5879,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4997
+      },
+      "reasoning": "Graphic Designer at Wipro, 7.2y exp; Graphic Designer at Wipro; Marketing Manager; skills: RAG, Vector Search, Hugging Face Transformers, Fine-tuning LLMs, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 25/100."
+    },
+    {
+      "candidate_id": "CAND_0027450",
+      "rank": 54,
+      "final_score": 0.4995972777501363,
+      "score_breakdown": {
+        "skill_match": 0.5346,
+        "career_quality": 0.1667,
+        "experience_fit": 0.9,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5878,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4996
+      },
+      "reasoning": "Civil Engineer at Acme Corp, 7.5y exp; Civil Engineer at Acme Corp; Business Analyst; skills: Semantic Search, Recommendation Systems, LLMs, LangChain, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0010207",
+      "rank": 55,
+      "final_score": 0.49953458166985504,
+      "score_breakdown": {
+        "skill_match": 0.5248,
+        "career_quality": 0.25,
+        "experience_fit": 0.78,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.5877,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4995
+      },
+      "reasoning": "HR Manager at Stark Industries, 5.9y exp; HR Manager at Stark Industries; Customer Support; skills: Vector Search, Hugging Face Transformers, LangChain, LLMs, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0005783",
+      "rank": 56,
+      "final_score": 0.4992017453032633,
+      "score_breakdown": {
+        "skill_match": 0.5301,
+        "career_quality": 0.125,
+        "experience_fit": 1.0,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.5873,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4992
+      },
+      "reasoning": "HR Manager at TCS, 7.0y exp; HR Manager at TCS; Graphic Designer; skills: Semantic Search, LLMs, Recommendation Systems, Information Retrieval, Sentence Transformers; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0016777",
+      "rank": 57,
+      "final_score": 0.49877405809547365,
+      "score_breakdown": {
+        "skill_match": 0.5337,
+        "career_quality": 0.25,
+        "experience_fit": 0.78,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.5868,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4988
+      },
+      "reasoning": "Project Manager at Stark Industries, 5.9y exp; Project Manager at Stark Industries; Marketing Manager; skills: Pinecone, Hugging Face Transformers, Semantic Search, LLMs, Fine-tuning LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0000821",
+      "rank": 58,
+      "final_score": 0.49867035666078147,
+      "score_breakdown": {
+        "skill_match": 0.5269,
+        "career_quality": 0.125,
+        "experience_fit": 0.98,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5867,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4987
+      },
+      "reasoning": "Mechanical Engineer at Wayne Enterprises, 6.9y exp; Mechanical Engineer at Wayne Enterprises; Project Manager; skills: Recommendation Systems, Pinecone, Sentence Transformers, Embeddings, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, re..."
+    },
+    {
+      "candidate_id": "CAND_0036598",
+      "rank": 59,
+      "final_score": 0.4985519417254828,
+      "score_breakdown": {
+        "skill_match": 0.5139,
+        "career_quality": 0.1667,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5865,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4986
+      },
+      "reasoning": "Civil Engineer at Initech, 7.3y exp; Civil Engineer at Initech; Mechanical Engineer; skills: Vector Search, Embeddings, Pinecone, Information Retrieval, LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0052370",
+      "rank": 60,
+      "final_score": 0.49794044120051756,
+      "score_breakdown": {
+        "skill_match": 0.5304,
+        "career_quality": 0.1667,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.5858,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4979
+      },
+      "reasoning": "Operations Manager at Stark Industries, 7.4y exp; Operations Manager at Stark Industries; Civil Engineer; skills: Information Retrieval, Vector Search, LangChain, Pinecone, Sentence Transformers; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval);..."
+    },
+    {
+      "candidate_id": "CAND_0017132",
+      "rank": 61,
+      "final_score": 0.49771784694802873,
+      "score_breakdown": {
+        "skill_match": 0.5068,
+        "career_quality": 0.1667,
+        "experience_fit": 1.0,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5856,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4977
+      },
+      "reasoning": "Mechanical Engineer at TCS, 7.0y exp; Mechanical Engineer at TCS; Graphic Designer; skills: Recommendation Systems, Embeddings, Fine-tuning LLMs, Information Retrieval, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 40..."
+    },
+    {
+      "candidate_id": "CAND_0037883",
+      "rank": 62,
+      "final_score": 0.49726200063817605,
+      "score_breakdown": {
+        "skill_match": 0.5296,
+        "career_quality": 0.1667,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 1.0,
+        "base_score": 0.585,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4973
+      },
+      "reasoning": "Mechanical Engineer at Hooli, 6.6y exp; Mechanical Engineer at Hooli; Graphic Designer; skills: Information Retrieval, Pinecone, Semantic Search, Recommendation Systems, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0022801",
+      "rank": 63,
+      "final_score": 0.49717707422855884,
+      "score_breakdown": {
+        "skill_match": 0.5419,
+        "career_quality": 0.125,
+        "experience_fit": 0.96,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 1.0,
+        "base_score": 0.5849,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4972
+      },
+      "reasoning": "Civil Engineer at Infosys, 7.2y exp; Civil Engineer at Infosys; Operations Manager; skills: FAISS, Pinecone, Sentence Transformers, Embeddings, Fine-tuning LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0095214",
+      "rank": 64,
+      "final_score": 0.4971339313417048,
+      "score_breakdown": {
+        "skill_match": 0.5296,
+        "career_quality": 0.25,
+        "experience_fit": 0.78,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 1.0,
+        "base_score": 0.5849,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4971
+      },
+      "reasoning": "Content Writer at Globex Inc, 8.1y exp; Content Writer at Globex Inc; Project Manager; skills: Pinecone, Vector Search, Sentence Transformers, Semantic Search, RAG; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0090716",
+      "rank": 65,
+      "final_score": 0.49609698115357637,
+      "score_breakdown": {
+        "skill_match": 0.5356,
+        "career_quality": 0.1667,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5836,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4961
+      },
+      "reasoning": "HR Manager at Globex Inc, 6.6y exp; HR Manager at Globex Inc; Content Writer; skills: Information Retrieval, Hugging Face Transformers, Embeddings, Sentence Transformers, LangChain; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0026791",
+      "rank": 66,
+      "final_score": 0.4958903779275107,
+      "score_breakdown": {
+        "skill_match": 0.5197,
+        "career_quality": 0.25,
+        "experience_fit": 0.74,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 1.0,
+        "base_score": 0.5834,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4959
+      },
+      "reasoning": "Content Writer at Hooli, 5.7y exp; Content Writer at Hooli; Civil Engineer; skills: Information Retrieval, LangChain, Semantic Search, LLMs, Hugging Face Transformers; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 4/100."
+    },
+    {
+      "candidate_id": "CAND_0012287",
+      "rank": 67,
+      "final_score": 0.49586529141311286,
+      "score_breakdown": {
+        "skill_match": 0.5268,
+        "career_quality": 0.25,
+        "experience_fit": 0.8,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5834,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4959
+      },
+      "reasoning": "Marketing Manager at Hooli, 6.0y exp; Marketing Manager at Hooli; Graphic Designer; skills: Semantic Search, Information Retrieval, Embeddings, FAISS, LangChain; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0067453",
+      "rank": 68,
+      "final_score": 0.4956481717684043,
+      "score_breakdown": {
+        "skill_match": 0.5318,
+        "career_quality": 0.25,
+        "experience_fit": 0.76,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 0.85,
+        "base_score": 0.5831,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4956
+      },
+      "reasoning": "Content Writer at Hooli, 5.8y exp; Content Writer at Hooli; Sales Executive; skills: Information Retrieval, Sentence Transformers, LangChain, Fine-tuning LLMs, LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0049464",
+      "rank": 69,
+      "final_score": 0.49519657644366705,
+      "score_breakdown": {
+        "skill_match": 0.5281,
+        "career_quality": 0.125,
+        "experience_fit": 1.0,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5826,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4952
+      },
+      "reasoning": "Civil Engineer at Pied Piper, 7.0y exp; Civil Engineer at Pied Piper; Content Writer; skills: LangChain, LLMs, Embeddings, Semantic Search, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0017960",
+      "rank": 70,
+      "final_score": 0.4949463807918417,
+      "score_breakdown": {
+        "skill_match": 0.4299,
+        "career_quality": 1.0,
+        "experience_fit": 0.86,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 1.0,
+        "base_score": 0.7615,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.0,
+        "matched_must": 3,
+        "final_score": 0.4949
+      },
+      "reasoning": "Recommendation Systems Engineer at Nykaa, 7.7y exp; Recommendation Systems Engineer at Nykaa; NLP Engineer; skills: LlamaIndex, QLoRA, Hugging Face Transformers, Machine Learning, Qdrant; JD coverage: 3/7 (information retrieval, python, retrieval); GitHub 92/100."
+    },
+    {
+      "candidate_id": "CAND_0013229",
+      "rank": 71,
+      "final_score": 0.4949357459208717,
+      "score_breakdown": {
+        "skill_match": 0.5336,
+        "career_quality": 0.25,
+        "experience_fit": 0.7,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 1.0,
+        "base_score": 0.5823,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4949
+      },
+      "reasoning": "Mechanical Engineer at Hooli, 5.5y exp; Mechanical Engineer at Hooli; Sales Executive; skills: RAG, Fine-tuning LLMs, Semantic Search, Pinecone, Vector Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0054804",
+      "rank": 72,
+      "final_score": 0.4947652579351517,
+      "score_breakdown": {
+        "skill_match": 0.5345,
+        "career_quality": 0.25,
+        "experience_fit": 0.8,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5821,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4948
+      },
+      "reasoning": "Mechanical Engineer at Initech, 6.0y exp; Mechanical Engineer at Initech; Graphic Designer; skills: RAG, Embeddings, FAISS, LLMs, Sentence Transformers; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0067461",
+      "rank": 73,
+      "final_score": 0.4947245189174597,
+      "score_breakdown": {
+        "skill_match": 0.5072,
+        "career_quality": 0.25,
+        "experience_fit": 0.76,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 1.0,
+        "base_score": 0.582,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4947
+      },
+      "reasoning": "Accountant at Hooli, 5.8y exp; Accountant at Hooli; Operations Manager; skills: Vector Search, RAG, Semantic Search, Embeddings, Pinecone; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0058607",
+      "rank": 74,
+      "final_score": 0.49463331809302813,
+      "score_breakdown": {
+        "skill_match": 0.5341,
+        "career_quality": 0.25,
+        "experience_fit": 0.8,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5819,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4946
+      },
+      "reasoning": "Civil Engineer at Acme Corp, 6.0y exp; Civil Engineer at Acme Corp; Accountant; skills: FAISS, Sentence Transformers, LangChain, LLMs, RAG; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 13/100."
+    },
+    {
+      "candidate_id": "CAND_0023017",
+      "rank": 75,
+      "final_score": 0.494209911125392,
+      "score_breakdown": {
+        "skill_match": 0.5259,
+        "career_quality": 0.1875,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5814,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4942
+      },
+      "reasoning": "Sales Executive at Initech, 7.4y exp; Sales Executive at Initech; Accountant; skills: Hugging Face Transformers, Pinecone, RAG, Semantic Search, Vector Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 47/100."
+    },
+    {
+      "candidate_id": "CAND_0048615",
+      "rank": 76,
+      "final_score": 0.494201582139861,
+      "score_breakdown": {
+        "skill_match": 0.5319,
+        "career_quality": 0.125,
+        "experience_fit": 0.96,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 1.0,
+        "base_score": 0.5814,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4942
+      },
+      "reasoning": "Graphic Designer at Wayne Enterprises, 7.2y exp; Graphic Designer at Wayne Enterprises; Customer Support; skills: FAISS, LLMs, Embeddings, Semantic Search, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 1/100."
+    },
+    {
+      "candidate_id": "CAND_0064780",
+      "rank": 77,
+      "final_score": 0.4940156650343196,
+      "score_breakdown": {
+        "skill_match": 0.5241,
+        "career_quality": 0.125,
+        "experience_fit": 1.0,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5812,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.494
+      },
+      "reasoning": "Project Manager at Hooli, 7.0y exp; Project Manager at Hooli; Content Writer; skills: Pinecone, Semantic Search, RAG, LangChain, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0000932",
+      "rank": 78,
+      "final_score": 0.4937962684873246,
+      "score_breakdown": {
+        "skill_match": 0.532,
+        "career_quality": 0.125,
+        "experience_fit": 0.98,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5809,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4938
+      },
+      "reasoning": "Operations Manager at Pied Piper, 6.9y exp; Operations Manager at Pied Piper; Accountant; skills: Pinecone, Embeddings, Semantic Search, Fine-tuning LLMs, LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0037433",
+      "rank": 79,
+      "final_score": 0.49347896916791645,
+      "score_breakdown": {
+        "skill_match": 0.4788,
+        "career_quality": 0.25,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5806,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4935
+      },
+      "reasoning": "Software Engineer at PolicyBazaar, 6.6y exp; Software Engineer at PolicyBazaar; Senior Data Engineer; skills: Information Retrieval, Embeddings, Python, RAG; JD coverage: 4/7 (embeddings, information retrieval, python, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0035945",
+      "rank": 80,
+      "final_score": 0.49326381955933707,
+      "score_breakdown": {
+        "skill_match": 0.5309,
+        "career_quality": 0.25,
+        "experience_fit": 0.72,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5803,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4933
+      },
+      "reasoning": "Marketing Manager at Initech, 8.4y exp; Marketing Manager at Initech; Accountant; skills: Hugging Face Transformers, Embeddings, RAG, Sentence Transformers, Pinecone; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0018754",
+      "rank": 81,
+      "final_score": 0.49258616898349805,
+      "score_breakdown": {
+        "skill_match": 0.5196,
+        "career_quality": 0.1667,
+        "experience_fit": 0.88,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5795,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4926
+      },
+      "reasoning": "Sales Executive at Acme Corp, 6.4y exp; Sales Executive at Acme Corp; Graphic Designer; skills: Hugging Face Transformers, Information Retrieval, Sentence Transformers, Vector Search, Fine-tuning LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retri..."
+    },
+    {
+      "candidate_id": "CAND_0035477",
+      "rank": 82,
+      "final_score": 0.49252574748577616,
+      "score_breakdown": {
+        "skill_match": 0.5241,
+        "career_quality": 0.25,
+        "experience_fit": 0.78,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5794,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4925
+      },
+      "reasoning": "Customer Support at Globex Inc, 5.9y exp; Customer Support at Globex Inc; Sales Executive; skills: LangChain, Sentence Transformers, Hugging Face Transformers, RAG, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 31/100."
+    },
+    {
+      "candidate_id": "CAND_0093595",
+      "rank": 83,
+      "final_score": 0.4925156854470528,
+      "score_breakdown": {
+        "skill_match": 0.5391,
+        "career_quality": 0.125,
+        "experience_fit": 0.98,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5794,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4925
+      },
+      "reasoning": "Graphic Designer at Wipro, 6.9y exp; Graphic Designer at Wipro; Mechanical Engineer; skills: Semantic Search, Pinecone, Information Retrieval, LLMs, Recommendation Systems; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0071936",
+      "rank": 84,
+      "final_score": 0.4924419299176449,
+      "score_breakdown": {
+        "skill_match": 0.5153,
+        "career_quality": 0.25,
+        "experience_fit": 0.8,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 0.85,
+        "base_score": 0.5793,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4924
+      },
+      "reasoning": "HR Manager at Hooli, 8.0y exp; HR Manager at Hooli; Civil Engineer; skills: RAG, Fine-tuning LLMs, Embeddings, Hugging Face Transformers, Information Retrieval; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0064544",
+      "rank": 85,
+      "final_score": 0.49237182781776717,
+      "score_breakdown": {
+        "skill_match": 0.5229,
+        "career_quality": 0.125,
+        "experience_fit": 0.94,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5793,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4924
+      },
+      "reasoning": "Sales Executive at Infosys, 7.3y exp; Sales Executive at Infosys; Graphic Designer; skills: Pinecone, Semantic Search, Fine-tuning LLMs, Recommendation Systems, Hugging Face Transformers; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0058340",
+      "rank": 86,
+      "final_score": 0.4922916212393837,
+      "score_breakdown": {
+        "skill_match": 0.5433,
+        "career_quality": 0.25,
+        "experience_fit": 0.76,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5792,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4923
+      },
+      "reasoning": "Sales Executive at Stark Industries, 8.2y exp; Sales Executive at Stark Industries; Mechanical Engineer; skills: Vector Search, Pinecone, Semantic Search, RAG, Fine-tuning LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0018525",
+      "rank": 87,
+      "final_score": 0.4920945750064598,
+      "score_breakdown": {
+        "skill_match": 0.5117,
+        "career_quality": 0.0833,
+        "experience_fit": 0.98,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 1.0,
+        "base_score": 0.5789,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4921
+      },
+      "reasoning": "HR Manager at Initech, 6.9y exp; HR Manager at Initech; Customer Support; skills: RAG, Embeddings, FAISS, Fine-tuning LLMs, Hugging Face Transformers; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0001842",
+      "rank": 88,
+      "final_score": 0.4920757599125545,
+      "score_breakdown": {
+        "skill_match": 0.4912,
+        "career_quality": 0.25,
+        "experience_fit": 0.88,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5789,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4921
+      },
+      "reasoning": "Sales Executive at Dunder Mifflin, 6.4y exp; Sales Executive at Dunder Mifflin; skills: Information Retrieval, LLMs, RAG, Semantic Search, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0041669",
+      "rank": 89,
+      "final_score": 0.49206789498826997,
+      "score_breakdown": {
+        "skill_match": 0.4429,
+        "career_quality": 1.0,
+        "experience_fit": 0.8,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 1.0,
+        "base_score": 0.757,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.0,
+        "matched_must": 3,
+        "final_score": 0.4921
+      },
+      "reasoning": "Recommendation Systems Engineer at CRED, 8.0y exp; Recommendation Systems Engineer at CRED; Search Engineer; skills: FAISS, Milvus, PEFT, MLflow, QLoRA; JD coverage: 3/7 (semantic search, information retrieval, retrieval); GitHub 70/100."
+    },
+    {
+      "candidate_id": "CAND_0030031",
+      "rank": 90,
+      "final_score": 0.4920421000113303,
+      "score_breakdown": {
+        "skill_match": 0.4488,
+        "career_quality": 0.75,
+        "experience_fit": 0.74,
+        "behavioral": 1.0,
+        "education": 0.64,
+        "location": 0.85,
+        "base_score": 0.6801,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.05,
+        "matched_must": 3,
+        "final_score": 0.492
+      },
+      "reasoning": "AI Engineer at Microsoft, 5.7y exp; AI Engineer at Microsoft; Senior Data Scientist; skills: Information Retrieval, PyTorch, Python, NLP, RAG; JD coverage: 3/7 (information retrieval, python, retrieval); GitHub 32/100."
+    },
+    {
+      "candidate_id": "CAND_0046511",
+      "rank": 91,
+      "final_score": 0.49192852988359803,
+      "score_breakdown": {
+        "skill_match": 0.5312,
+        "career_quality": 0.0833,
+        "experience_fit": 0.96,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 1.0,
+        "base_score": 0.5787,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4919
+      },
+      "reasoning": "Accountant at Pied Piper, 7.2y exp; Accountant at Pied Piper; Marketing Manager; skills: Semantic Search, FAISS, LangChain, Hugging Face Transformers, Fine-tuning LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 1/100."
+    },
+    {
+      "candidate_id": "CAND_0020471",
+      "rank": 92,
+      "final_score": 0.4918941216672289,
+      "score_breakdown": {
+        "skill_match": 0.5277,
+        "career_quality": 0.15,
+        "experience_fit": 0.96,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5787,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4919
+      },
+      "reasoning": "Project Manager at Hooli, 6.8y exp; Project Manager at Hooli; Business Analyst; skills: Recommendation Systems, Embeddings, RAG, Semantic Search, LangChain; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0005649",
+      "rank": 93,
+      "final_score": 0.4918459795769256,
+      "score_breakdown": {
+        "skill_match": 0.4466,
+        "career_quality": 0.9375,
+        "experience_fit": 0.92,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 1.0,
+        "base_score": 0.7567,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.65,
+        "combo_bonus": 0.0,
+        "matched_must": 3,
+        "final_score": 0.4918
+      },
+      "reasoning": "Senior Data Scientist at Sarvam AI, 7.4y exp; Senior Data Scientist at Sarvam AI; Recommendation Systems Engineer; skills: Deep Learning, TensorFlow, Fine-tuning LLMs, Recommendation Systems, QLoRA; JD coverage: 3/7 (semantic search, information retrieval, retrieval); GitHub 8..."
+    },
+    {
+      "candidate_id": "CAND_0029047",
+      "rank": 94,
+      "final_score": 0.49165816467448153,
+      "score_breakdown": {
+        "skill_match": 0.5326,
+        "career_quality": 0.25,
+        "experience_fit": 0.78,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5784,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4917
+      },
+      "reasoning": "Content Writer at Acme Corp, 5.9y exp; Content Writer at Acme Corp; Civil Engineer; skills: Pinecone, FAISS, Hugging Face Transformers, Semantic Search, Fine-tuning LLMs; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0034369",
+      "rank": 95,
+      "final_score": 0.49158449555085354,
+      "score_breakdown": {
+        "skill_match": 0.5162,
+        "career_quality": 0.1667,
+        "experience_fit": 0.88,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5783,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4916
+      },
+      "reasoning": "Project Manager at Globex Inc, 6.4y exp; Project Manager at Globex Inc; Accountant; skills: RAG, Pinecone, Vector Search, LLMs, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0064615",
+      "rank": 96,
+      "final_score": 0.4910041532406656,
+      "score_breakdown": {
+        "skill_match": 0.5304,
+        "career_quality": 0.25,
+        "experience_fit": 0.78,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5777,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.491
+      },
+      "reasoning": "Marketing Manager at Globex Inc, 8.1y exp; Marketing Manager at Globex Inc; Sales Executive; skills: Pinecone, FAISS, Embeddings, RAG, Sentence Transformers; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0080104",
+      "rank": 97,
+      "final_score": 0.4906941077014272,
+      "score_breakdown": {
+        "skill_match": 0.5208,
+        "career_quality": 0.25,
+        "experience_fit": 0.8,
+        "behavioral": 1.0,
+        "education": 0.4,
+        "location": 0.85,
+        "base_score": 0.5773,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4907
+      },
+      "reasoning": "Operations Manager at Dunder Mifflin, 6.0y exp; Operations Manager at Dunder Mifflin; HR Manager; skills: LLMs, Recommendation Systems, Vector Search, Hugging Face Transformers, Pinecone; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0007513",
+      "rank": 98,
+      "final_score": 0.49052769591629364,
+      "score_breakdown": {
+        "skill_match": 0.5293,
+        "career_quality": 0.0833,
+        "experience_fit": 0.98,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5771,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4905
+      },
+      "reasoning": "Marketing Manager at TCS, 6.9y exp; Marketing Manager at TCS; Graphic Designer; skills: Pinecone, Sentence Transformers, Semantic Search, Fine-tuning LLMs, Embeddings; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0032919",
+      "rank": 99,
+      "final_score": 0.49049346908813524,
+      "score_breakdown": {
+        "skill_match": 0.5206,
+        "career_quality": 0.0833,
+        "experience_fit": 1.0,
+        "behavioral": 1.0,
+        "education": 0.48,
+        "location": 1.0,
+        "base_score": 0.5771,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4905
+      },
+      "reasoning": "Project Manager at Stark Industries, 7.0y exp; Project Manager at Stark Industries; HR Manager; skills: Sentence Transformers, Hugging Face Transformers, Recommendation Systems, FAISS, LangChain; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval)."
+    },
+    {
+      "candidate_id": "CAND_0098723",
+      "rank": 100,
+      "final_score": 0.4904004876183397,
+      "score_breakdown": {
+        "skill_match": 0.5184,
+        "career_quality": 0.25,
+        "experience_fit": 0.7,
+        "behavioral": 1.0,
+        "education": 0.56,
+        "location": 1.0,
+        "base_score": 0.5769,
+        "penalty_multiplier": 1.0,
+        "skill_gate": 0.85,
+        "combo_bonus": 0.0,
+        "matched_must": 4,
+        "final_score": 0.4904
+      },
+      "reasoning": "Business Analyst at Stark Industries, 5.5y exp; Business Analyst at Stark Industries; Marketing Manager; skills: LLMs, RAG, Hugging Face Transformers, FAISS, Semantic Search; JD coverage: 4/7 (embeddings, semantic search, information retrieval, retrieval); GitHub 8/100."
+    }
+  ],
+  "statistics": {
+    "total_candidates_scored": 100000,
+    "score_range": {
+      "min": 0.0,
+      "max": 0.8962161095614712
+    },
+    "honeypots_detected": 11913
+  }
+}

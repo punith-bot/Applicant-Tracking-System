@@ -1,0 +1,35 @@
+# Submission Metadata — Redrob Intelligent Candidate Ranking Engine
+# Fill in your team details below before submitting.
+
+team:
+  name: ""                # Your team name
+  members:
+    - name: ""            # Team member 1
+      email: ""
+      phone: ""
+    - name: ""            # Team member 2 (optional)
+      email: ""
+      phone: ""
+
+submission:
+  title: "Redrob Intelligent Candidate Ranking Engine"
+  description: >
+    Modular candidate ranking system for Senior AI Engineer role.
+    6-layer weighted scoring with skill gate multiplier, combo bonuses,
+    9 honeypot detection rules, TF-IDF semantic matching, and
+    fact-based reasoning. CPU-only, offline processing of 100K candidates.
+
+  reproduce_command: "pip install -r requirements.txt && python pipeline.py --candidates candidates.jsonl"
+  validate_command: "python validate_submission.py submission.csv"
+
+  runtime_seconds: 40
+  memory_gb: 2
+  cpu_only: true
+  network_required: false
+
+  output_file: "submission.csv"
+  output_rows: 100
+
+repository:
+  url: ""                 # GitHub repo URL
+  branch: "main"

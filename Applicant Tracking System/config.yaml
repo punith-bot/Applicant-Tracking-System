@@ -1,0 +1,188 @@
+# ============================================================
+# Redrob Hackathon — Candidate Ranker Configuration
+# ============================================================
+# All weights sum to 1.0 in their respective groups.
+# Adjust per role type without touching code.
+
+# ── Scoring weights (must sum to 1.0) ──────────────────────
+weights:
+  skill_match:       0.35   # TF-IDF + semantic skill alignment
+  career_quality:    0.25   # title relevance + company type + career narrative
+  experience_fit:    0.15   # years vs JD band + role seniority
+  behavioral:        0.15   # engagement, availability, response signals
+  education:         0.05   # degree level + institution tier
+  location_bonus:    0.05   # India location + relocation willingness
+
+# ── JD requirements (parsed and used by scorer) ────────────
+jd:
+  title: "Senior AI Engineer"
+  min_years: 5
+  max_years: 9          # soft upper bound used for over-qualification check
+  preferred_locations:
+    - "Pune"
+    - "Noida"
+    - "Bangalore"
+    - "Bengaluru"
+    - "Hyderabad"
+    - "Mumbai"
+    - "Delhi"
+    - "Gurugram"
+    - "Gurgaon"
+  preferred_country: "India"
+  preferred_work_modes:
+    - "hybrid"
+    - "flexible"
+    - "onsite"
+
+  # Must-have skills (hard requirements; absence penalizes heavily)
+  must_have_skills:
+    - "embeddings"
+    - "vector database"
+    - "semantic search"
+    - "information retrieval"
+    - "python"
+    - "ranking"
+    - "retrieval"
+
+  # Nice-to-have skills
+  nice_to_have_skills:
+    - "faiss"
+    - "pinecone"
+    - "qdrant"
+    - "weaviate"
+    - "milvus"
+    - "opensearch"
+    - "elasticsearch"
+    - "sentence transformers"
+    - "hugging face"
+    - "transformers"
+    - "fine-tuning"
+    - "lora"
+    - "qlora"
+    - "peft"
+    - "langchain"
+    - "llamaindex"
+    - "rag"
+    - "ndcg"
+    - "mrr"
+    - "learning to rank"
+    - "xgboost"
+    - "a/b testing"
+    - "mlops"
+    - "mlflow"
+    - "pytorch"
+    - "tensorflow"
+    - "scikit-learn"
+    - "recommendation systems"
+    - "nlp"
+    - "text embeddings"
+    - "reranking"
+    - "bm25"
+    - "hybrid search"
+    - "vector search"
+    - "openai"
+    - "llm"
+    - "machine learning"
+    - "deep learning"
+
+  # Skill synonyms — maps aliases to canonical must-have skill names
+  skill_synonyms:
+    "ml": "machine learning"
+    "dl": "deep learning"
+    "hf": "hugging face"
+    "huggingface": "hugging face"
+    "sentence-transformers": "sentence transformers"
+    "vector db": "vector database"
+    "vector store": "vector database"
+    "ann": "vector database"
+    "approximate nearest neighbor": "vector database"
+    "embedding": "embeddings"
+    "text embedding": "embeddings"
+    "dense retrieval": "retrieval"
+    "sparse retrieval": "retrieval"
+    "ir": "information retrieval"
+    "py": "python"
+    "rerank": "ranking"
+    "re-ranking": "ranking"
+    "reranking": "ranking"
+
+  # Career signals — titles that strongly indicate fit
+  positive_title_keywords:
+    - "ml engineer"
+    - "machine learning engineer"
+    - "ai engineer"
+    - "nlp engineer"
+    - "search engineer"
+    - "recommendation"
+    - "applied scientist"
+    - "research engineer"
+    - "data scientist"
+    - "senior engineer"
+    - "staff engineer"
+    - "principal engineer"
+    - "ranking engineer"
+    - "retrieval"
+    - "information retrieval"
+
+  # Company types that indicate product-company experience (positive signal)
+  product_company_sizes:
+    - "51-200"
+    - "201-500"
+    - "501-1000"
+    - "1001-5000"
+    - "5001-10000"
+
+  # Consulting companies (explicit disqualifier per JD if entire career)
+  consulting_companies:
+    - "TCS"
+    - "Infosys"
+    - "Wipro"
+    - "Accenture"
+    - "Cognizant"
+    - "Capgemini"
+    - "HCL"
+    - "Mindtree"
+    - "Tech Mahindra"
+    - "Mphasis"
+    - "Hexaware"
+
+# ── Behavioral signal weights (within behavioral score) ─────
+behavioral_weights:
+  open_to_work:           0.20
+  recency:                0.25   # last_active_date
+  response_rate:          0.20
+  interview_completion:   0.15
+  notice_period:          0.10   # shorter = better
+  profile_completeness:   0.10
+
+# ── Behavioral thresholds ───────────────────────────────────
+behavioral_thresholds:
+  max_notice_days: 90          # candidates with >90 days notice are penalized
+  ideal_notice_days: 30
+  recency_cutoff_days: 180     # inactive > 180 days = very low recency score
+  min_response_rate: 0.10      # below this = effectively unavailable
+
+# ── Output settings ─────────────────────────────────────────
+# ── Combo bonus definitions ───────────────────────────────────
+# Each combo: list of skill categories + additive bonus value
+skill_combos:
+  - skills: ["vector database", "embeddings", "python"]
+    bonus: 0.08
+  - skills: ["retrieval", "ranking"]
+    bonus: 0.06
+  - skills: ["rag", "llm", "vector database"]
+    bonus: 0.06
+  - skills: ["nlp", "retrieval", "embeddings"]
+    bonus: 0.07
+  - skills: ["python", "nlp", "rag"]
+    bonus: 0.05
+
+# ── Skill gate thresholds (count-based mapping) ──────────────
+skill_gate:
+  thresholds: {0: 0.0, 1: 0.15, 2: 0.35, 3: 0.65, 4: 0.85, 5: 1.0, 6: 1.0, 7: 1.0}
+
+# ── Output settings ──────────────────────────────────────────
+output:
+  top_n: 100
+  score_decimal_places: 4
+  include_score_breakdown: true
